@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120">
+
+<style>
+  text { font-family: 'Courier New', Consolas, 'Liberation Mono', monospace; }
+  .art { font-size: 16px; font-weight: bold; }
+  .cy { fill: #00fff9; opacity: .6; animation: gc 3.2s infinite steps(1); }
+  .mg { fill: #ff00c1; opacity: .6; animation: gm 3.2s infinite steps(1); }
+  .sl1 { animation: s1 4.1s infinite steps(1); }
+  .sl2 { animation: s2 2.7s infinite steps(1); }
+  .sl3 { animation: s3 5.3s infinite steps(1); }
+  .blink { animation: bl 1s infinite steps(1); }
+  .flick { animation: fl 6s infinite; }
+  @keyframes gc { 0%{transform:translate(-2px,0)} 88%{transform:translate(-7px,1px)} 91%{transform:translate(4px,-2px)} 94%{transform:translate(-2px,0)} }
+  @keyframes gm { 0%{transform:translate(2px,0)} 88%{transform:translate(8px,-1px)} 91%{transform:translate(-5px,2px)} 94%{transform:translate(2px,0)} }
+  @keyframes s1 { 0%{transform:translateX(0)} 70%{transform:translateX(18px)} 74%{transform:translateX(-9px)} 78%{transform:translateX(0)} }
+  @keyframes s2 { 0%{transform:translateX(0)} 40%{transform:translateX(-22px)} 44%{transform:translateX(0)} 85%{transform:translateX(11px)} 88%{transform:translateX(0)} }
+  @keyframes s3 { 0%{transform:translateX(0)} 20%{transform:translateX(30px)} 22%{transform:translateX(-14px)} 25%{transform:translateX(0)} }
+  @keyframes bl { 0%{opacity:1} 50%{opacity:0} }
+  @keyframes fl { 0%,100%{opacity:1} 46%{opacity:1} 47%{opacity:.3} 48%{opacity:1} 49%{opacity:.5} 50%{opacity:1} }
+</style>
+<defs>
+<linearGradient id="rgb" x1="0" y1="0" x2="1" y2="1" spreadMethod="reflect" gradientUnits="objectBoundingBox">
+  <stop offset="0.000" stop-color="#ff00c1"/><stop offset="0.143" stop-color="#9600ff"/><stop offset="0.286" stop-color="#4900ff"/><stop offset="0.429" stop-color="#00b8ff"/><stop offset="0.571" stop-color="#00fff9"/><stop offset="0.714" stop-color="#39ff14"/><stop offset="0.857" stop-color="#fff700"/><stop offset="1.000" stop-color="#ff00c1"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 1;0 0" dur="7s" repeatCount="indefinite"/>
+</linearGradient>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+  <rect width="4" height="2" fill="#000" opacity=".35"/>
+</pattern>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75">
+  <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+  <stop offset="1" stop-color="#000" stop-opacity=".85"/>
+</radialGradient></defs>
+<rect width="900" height="120" fill="#07000f"/>
+<g font-size="26" font-weight="bold" text-anchor="middle" letter-spacing="3">
+  <text x="450.0" y="58" fill="#00fff9" class="cy">SEÑAL PERDIDA // vuelve pronto // 接続終了</text>
+  <text x="450.0" y="58" fill="#ff00c1" class="mg">SEÑAL PERDIDA // vuelve pronto // 接続終了</text>
+  <text x="450.0" y="58" fill="url(#rgb)" class="flick">SEÑAL PERDIDA // vuelve pronto // 接続終了</text>
+</g>
+<text x="450.0" y="92" font-size="13" fill="#9600ff" text-anchor="middle" xml:space="preserve">[ EOF ]  0x00 0x00 0x00  <tspan class="blink" fill="#fff">_</tspan></text>
+<rect width="900" height="120" fill="url(#scan)"/>
+<rect width="900" height="120" fill="url(#vig)"/>
+</svg>
